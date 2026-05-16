@@ -78,7 +78,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   // Sync i18n language with persisted user setting
   useEffect(() => {
     const parsed = LanguageSchema.safeParse(settings?.language);
-    const language = parsed.success ? parsed.data : "en";
+    const language = parsed.success ? parsed.data : "zh-CN";
     if (i18n.language !== language) {
       i18n.changeLanguage(language);
     }

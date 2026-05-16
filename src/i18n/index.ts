@@ -62,7 +62,7 @@ const resources = {
 
 i18n.use(initReactI18next).init({
   resources,
-  lng: "en", // Default; overridden by user setting on startup
+  lng: "zh-CN", // Default; overridden by user setting on startup
   fallbackLng: "en",
   defaultNS: "common",
   ns: ["common", "settings", "chat", "home", "errors"],
